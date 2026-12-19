@@ -1,0 +1,47 @@
+{
+ "version": "1.1.0",
+ "notes": "First release with live updates.",
+ "date": "2026-12-19T02:44:26.595Z",
+ "files": [
+  {
+   "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
+   "sha256": "69a2ee93cdfa8fcccec3beed92a9a8c15e4ef6ea7442aa921d83e9180c552423",
+   "size": 22620
+  },
+  {
+   "path": "fonts/nunito-latin-400-normal.woff2",
+   "sha256": "a5906e15ceb68f73d3b2c2076b4057c3f6ed401186d56283b45ce12944ca0735",
+   "size": 16316
+  },
+  {
+   "path": "fonts/nunito-latin-600-normal.woff2",
+   "sha256": "45f437de32ff5973eb5616b43c1308bf9fe897442f3d78a603c4cd0a06d66573",
+   "size": 16556
+  },
+  {
+   "path": "fonts/nunito-latin-800-normal.woff2",
+   "sha256": "2363d3ed037283ebb961e8c4b4917e40a8bc8853cf9965cf1ea7b4daa1df630a",
+   "size": 16520
+  },
+  {
+   "path": "index.html",
+   "sha256": "2aa4e2eb13e12c49e2ce4c226de288547c446ae7b81f84ccd0e83ee3308e55a8",
+   "size": 1395423
+  },
+  {
+   "path": "sprites/README.txt",
+   "sha256": "0d59f79009bc5b246bbc48aa8180a73a3f428ab7eccda5926ea830225ba25ac0",
+   "size": 1133
+  },
+  {
+   "path": "voice/README.txt",
+   "sha256": "cef05ea63c29b4b6d9d5df62502ae65d77beda39c5baebcabc34836adfe1c0d9",
+   "size": 438
+  },
+  {
+   "path": "voice/kara/index.js",
+   "sha256": "b71844fc5e9ddff9ea6222fa38977c4bb3cb827b17397db9ad36d812babf3444",
+   "size": 22
+  }
+ ]
+}

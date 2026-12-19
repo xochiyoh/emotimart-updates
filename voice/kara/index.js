@@ -1,0 +1,1 @@
+window.KARA_VOICE=[];
