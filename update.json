@@ -1,7 +1,7 @@
 {
- "version": "1.1.0",
- "notes": "First release with live updates.",
- "date": "2026-12-19T02:44:26.595Z",
+ "version": "1.2.0",
+ "notes": "Pathos: Sentimart 24, new art for Kara and the store, CDs and aisle 4, phone chats and photos, new recipes, Mei-hua's exam, dress-up fitted to the new art, money in 元.",
+ "date": "2026-12-20T20:34:24.270Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "2aa4e2eb13e12c49e2ce4c226de288547c446ae7b81f84ccd0e83ee3308e55a8",
-   "size": 1395423
+   "sha256": "0ae0d92d2628708ef71bce7a14674c50c220e09c1338c9e854090e2235a044ba",
+   "size": 2239564
   },
   {
    "path": "sprites/README.txt",
