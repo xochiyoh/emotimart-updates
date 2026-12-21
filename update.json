@@ -1,7 +1,7 @@
 {
- "version": "1.3.0",
- "notes": "Full-screen Pill Blaster with solo levels, rankings and a separate 2-player mode with Kara. Farmers' market and pantry, weekend street stall, Saturdays off, People app and relationships, wander the store, eating animation and places to rest, phone replies, sounds and ringtones, a calendar set in April, app start-up screens, a taller phone.",
- "date": "2026-12-21T13:31:09.596Z",
+ "version": "1.4.0",
+ "notes": "New hand art in nine skin tones including vitiligo, with scrap fabric showing on your sleeve patches. Default name Chii and skin tone 6. Easier keyboard navigation in Pill Blaster levels.",
+ "date": "2026-12-21T23:41:48.930Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "ed58ee48637ae951c481a2f4d7a460b2320c76ee08e824e9e92f16509e978158",
-   "size": 2548954
+   "sha256": "6d9258287a4698845a9a9ac4b2ba31520e4e759d49316d1b80a29d7c7922c20d",
+   "size": 3414297
   },
   {
    "path": "sprites/README.txt",
