@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
- "notes": "New hand art in nine skin tones including vitiligo, with scrap fabric showing on your sleeve patches. Default name Chii and skin tone 6. Easier keyboard navigation in Pill Blaster levels.",
- "date": "2026-12-21T23:41:48.930Z",
+ "version": "1.5.0",
+ "notes": "Animations at places you sit and a new eating animation. A café in Sentimart with a menu you pick up and table service from Kara. The apartment stays in 3D, is roomier and easier to click around. Slower egg cracking. Feelings now fade at bedtime, not before you get home.",
+ "date": "2026-12-22T02:03:50.956Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "6d9258287a4698845a9a9ac4b2ba31520e4e759d49316d1b80a29d7c7922c20d",
-   "size": 3414297
+   "sha256": "7f1037d05bd227a803035d87194716f74322845611b816aafa137af0d86a77c5",
+   "size": 3444952
   },
   {
    "path": "sprites/README.txt",
