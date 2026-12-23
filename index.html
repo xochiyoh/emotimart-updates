@@ -7308,11 +7308,12 @@ async function prologue(from){
   speak("Narrator","Your face first. Then the words.");
   let r=await ask([{l:"Smile, a little",k:["joy"],p:0,n:"smile: adequate"},{l:"Smile, big",k:["joy","nerve"],p:1,n:"smile: friendly"},{l:"Don't smile",k:["fear","sad"],p:-1,n:"does not smile"}]);
   $("play").replaceChildren();await clip.note(r.n,r.p);
-  await you("Hello, it's nice to meet you. My work name is Yi-chi (以祺),");
-  $("play").replaceChildren();await clip.note("established work name, pronounced well",2);
+  await you("Hello, it's nice to meet you.");
+  $("play").replaceChildren();
   /* the name */
   speak("You","My work name is Yi-chi (以祺), but everyone just calls me...");
   S.name=await sayName([{l:"A-chi",h:"sounds childish",k:["joy","sad"],v:"A-chi"},{l:"Lucky",h:"sounds foreign",k:["wonder","fear"],v:"Lucky"},{l:"Hsiao-chi",h:"sounds stingy",k:["anger","joy"],v:"Hsiao-chi"},{l:"Something else...",h:"sounds like you",k:["nerve","wonder"]}]);
+  await clip.note("established work name, pronounced well",2);
   hud();await you("...{name}.");
   $("play").replaceChildren();await clip.note("nickname. on good terms with coworkers",2);
   /* the papers */

@@ -1,7 +1,7 @@
 {
- "version": "1.7.0",
- "notes": "A title screen that looks like a glowing phone, with koto menu music, a new start sound and a flickering Sentimart sign. Recorded waiting-room chatter, machine beeps, a ticking clock in the interview and a printing sound on menu screens. The running legs are gone.",
- "date": "2026-12-23T02:09:59.758Z",
+ "version": "1.7.1",
+ "notes": "Yi-chi now says the name introduction once.",
+ "date": "2026-12-23T02:14:44.103Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "d1d6ec9562868c5b6b38c5049ba0a9611f6ac3f1c5bf8ffcb1c7695a76355373",
-   "size": 5389097
+   "sha256": "993bba00362f83c5cb57e095b40633d2c08a8829bb1be4016cbbf28e726b8eb0",
+   "size": 5389067
   },
   {
    "path": "sprites/README.txt",
