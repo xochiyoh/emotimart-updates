@@ -1,3 +1,3 @@
 # Pathos updates
 Live update files for the installed Pathos app. The game checks `update.json` here and downloads changed files.
-Current version: **1.7.1**. Yi-chi now says the name introduction once.
+Current version: **1.8.0**. Your flat is rebuilt in 3D with warm lamps and things to use, and the walks to work and home are 3D streets to match. Every still scene has been repainted with real textures and lamplight: the warehouse, your belt, the break room, the café, the stalls, the shop aisles, the halls and the stairs. The factory and streets are more cyberpunk, sitting spots have their own music, the log unrolls like a scroll, coasting has new pixel art, and people's notes unlock as you get to know them.
