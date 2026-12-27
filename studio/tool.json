@@ -1,0 +1,73 @@
+{
+ "kind": "pathos-studio",
+ "version": "1.0.3",
+ "notes": "The new bob with tufts and flicks, a tracksuit, jeans, flares, skirts, high-tops, work boots and socks. The studio updates itself from here on.",
+ "made": "2026-12-27T06:59:54.206Z",
+ "files": [
+  {
+   "path": "fonts/figtree.woff2",
+   "sha256": "85d7f36bea5381fb9d47b8bf214dcac04a358c7f8676cb186cf0ecbc4ca3968f",
+   "size": 19472
+  },
+  {
+   "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
+   "sha256": "69a2ee93cdfa8fcccec3beed92a9a8c15e4ef6ea7442aa921d83e9180c552423",
+   "size": 22620
+  },
+  {
+   "path": "fonts/mplus-700.woff2",
+   "sha256": "a625d3f9bb95dc05075db916790e9b402785110c050225023cb6074f55a7dc95",
+   "size": 21800
+  },
+  {
+   "path": "fonts/mplus-800.woff2",
+   "sha256": "cc68600a7ce6114792aa0e01cb0d56300a85fae2164072aaf3b7ec981a0b35ca",
+   "size": 21736
+  },
+  {
+   "path": "fonts/nunito-400.woff2",
+   "sha256": "743e682261b89918f53285be76009fda675ed663e7d1ce8007ae4db2a1c59347",
+   "size": 16020
+  },
+  {
+   "path": "fonts/nunito-700.woff2",
+   "sha256": "8464035d66df964f13cab37fb65e2f5c015d272f5dab25632640b37db804f0a2",
+   "size": 16060
+  },
+  {
+   "path": "fonts/nunito-latin-400-normal.woff2",
+   "sha256": "a5906e15ceb68f73d3b2c2076b4057c3f6ed401186d56283b45ce12944ca0735",
+   "size": 16316
+  },
+  {
+   "path": "fonts/nunito-latin-600-normal.woff2",
+   "sha256": "45f437de32ff5973eb5616b43c1308bf9fe897442f3d78a603c4cd0a06d66573",
+   "size": 16556
+  },
+  {
+   "path": "fonts/nunito-latin-800-normal.woff2",
+   "sha256": "2363d3ed037283ebb961e8c4b4917e40a8bc8853cf9965cf1ea7b4daa1df630a",
+   "size": 16520
+  },
+  {
+   "path": "index.html",
+   "sha256": "96e4c07504905bc570b52b0b09fa28b5cd09351ef0223d01c6db6593677d484d",
+   "size": 293
+  },
+  {
+   "path": "people.pack",
+   "sha256": "df7ed6b394bb002ff6b900c93198ce7004640d0da7c671a7f883c3f59b4f416d",
+   "size": 2057624
+  },
+  {
+   "path": "studio.css",
+   "sha256": "928c1f38e6fed5b958b9b1ae107f9a64162acc342c0f637069db1871502773a3",
+   "size": 57473
+  },
+  {
+   "path": "studio.js",
+   "sha256": "99b3319f204dbcce87e6bed93c06a8e8488594301fc2d30e7bcc3bcd32dcfffd",
+   "size": 1158675
+  }
+ ]
+}
