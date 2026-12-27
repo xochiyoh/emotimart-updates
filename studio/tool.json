@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.6",
- "notes": "Tousled is the new hand-drawn one now, with a full round top, swept strands and flicked tails. Anyone wearing Tousled gets it.",
- "made": "2026-12-27T14:51:42.899Z",
+ "version": "1.0.7",
+ "notes": "Choppy is the new hand-drawn one now, with a real top, so it doesn't need a hat anymore. Anyone wearing Choppy gets it.",
+ "made": "2026-12-27T16:16:30.126Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "66121ee112e9a7c9a605cedc56db9f9f4ba9cb1709f2371fce839a8dbcb9c012",
-   "size": 2466774
+   "sha256": "826be8a2bcd5700034cee0eb00734f382218eeceb06ddcf21b207e0480f1038c",
+   "size": 2835551
   },
   {
    "path": "studio.css",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "e28a055bd15ccc7512831dd14cfe10f75ba715e7411d2568e57f8da4bf631981",
-   "size": 1166991
+   "sha256": "9af965a9599a105e059a9d27b79fb4d6892e68b73043f1a56112c3ea267b98f8",
+   "size": 1166521
   }
  ]
 }
