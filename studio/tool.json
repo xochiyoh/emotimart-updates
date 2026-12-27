@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.3",
- "notes": "The new bob with tufts and flicks, a tracksuit, jeans, flares, skirts, high-tops, work boots and socks. The studio updates itself from here on.",
- "made": "2026-12-27T06:59:54.206Z",
+ "version": "1.0.4",
+ "notes": "Everyone already in the game can have a 3D model now: open them in Characters and pick the 3D look tab. And there's an Update studio button at the top that gets the newest studio straight away.",
+ "made": "2026-12-27T12:43:09.688Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "928c1f38e6fed5b958b9b1ae107f9a64162acc342c0f637069db1871502773a3",
-   "size": 57473
+   "sha256": "f4c193d2f51f5d1f0bee093ebfb76f6ef771b5b8654c2dfaef2d1c745ba4beba",
+   "size": 58092
   },
   {
    "path": "studio.js",
-   "sha256": "99b3319f204dbcce87e6bed93c06a8e8488594301fc2d30e7bcc3bcd32dcfffd",
-   "size": 1158675
+   "sha256": "e28a055bd15ccc7512831dd14cfe10f75ba715e7411d2568e57f8da4bf631981",
+   "size": 1166991
   }
  ]
 }
