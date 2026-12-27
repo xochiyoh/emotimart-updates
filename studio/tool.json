@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.8",
- "notes": "The Bob and Tousled have smooth tops now: every strand meets at one point on the head.",
- "made": "2026-12-27T16:48:03.833Z",
+ "version": "1.0.9",
+ "notes": "New Wolf cut: one big sweeping bang, full tufts, points that flip out, and a strand behind each ear.",
+ "made": "2026-12-27T18:46:37.624Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "594e20e623c9fdbe45cf131405cc4dfd9657e1bbab9117a011f6ad1ab1904d0f",
-   "size": 3031663
+   "sha256": "047e4b288f8d551cbd52c45e9b71fcf7da994d0f84b9bdccfe5a57f67498a57e",
+   "size": 3410747
   },
   {
    "path": "studio.css",
