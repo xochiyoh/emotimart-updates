@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.7",
- "notes": "Choppy is the new hand-drawn one now, with a real top, so it doesn't need a hat anymore. Anyone wearing Choppy gets it.",
- "made": "2026-12-27T16:16:30.126Z",
+ "version": "1.0.8",
+ "notes": "The Bob and Tousled have smooth tops now: every strand meets at one point on the head.",
+ "made": "2026-12-27T16:48:03.833Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "826be8a2bcd5700034cee0eb00734f382218eeceb06ddcf21b207e0480f1038c",
-   "size": 2835551
+   "sha256": "594e20e623c9fdbe45cf131405cc4dfd9657e1bbab9117a011f6ad1ab1904d0f",
+   "size": 3031663
   },
   {
    "path": "studio.css",
