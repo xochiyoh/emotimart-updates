@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.4",
- "notes": "Everyone already in the game can have a 3D model now: open them in Characters and pick the 3D look tab. And there's an Update studio button at the top that gets the newest studio straight away.",
- "made": "2026-12-27T12:43:09.688Z",
+ "version": "1.0.5",
+ "notes": "The Bob is the new hand-drawn one now, with the ahoge, curly ends and new bangs. Anyone wearing the Bob gets it.",
+ "made": "2026-12-27T13:48:03.672Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "df7ed6b394bb002ff6b900c93198ce7004640d0da7c671a7f883c3f59b4f416d",
-   "size": 2057624
+   "sha256": "4150f671c6131908b1091a50488a76bffefa341ee4affc4646a00f3e5c81cd86",
+   "size": 2312993
   },
   {
    "path": "studio.css",
