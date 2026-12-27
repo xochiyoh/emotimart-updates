@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.9",
- "notes": "New Wolf cut: one big sweeping bang, full tufts, points that flip out, and a strand behind each ear.",
- "made": "2026-12-27T18:46:37.624Z",
+ "version": "1.0.10",
+ "notes": "New Curls and sunglasses: smooth round curls, big round bangs, full side curls and a curl on top.",
+ "made": "2026-12-27T19:07:54.147Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "047e4b288f8d551cbd52c45e9b71fcf7da994d0f84b9bdccfe5a57f67498a57e",
-   "size": 3410747
+   "sha256": "401a5067eacf1d443e34394cbe7a1f66857957468c675c8507f74f27b9c3ac6e",
+   "size": 3750499
   },
   {
    "path": "studio.css",
