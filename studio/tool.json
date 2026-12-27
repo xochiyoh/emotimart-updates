@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.10",
- "notes": "New Curls and sunglasses: smooth round curls, big round bangs, full side curls and a curl on top.",
- "made": "2026-12-27T19:07:54.147Z",
+ "version": "1.0.11",
+ "notes": "New Long hair with swept bangs and a full back, and a new Bob and headscarf with blunt bangs.",
+ "made": "2026-12-27T21:51:39.827Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "401a5067eacf1d443e34394cbe7a1f66857957468c675c8507f74f27b9c3ac6e",
-   "size": 3750499
+   "sha256": "5111c18bc96c7db6288c22ffb2c2e961e05013a91b9e12de5b8283ce87f4d600",
+   "size": 5027087
   },
   {
    "path": "studio.css",
