@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.5",
- "notes": "The Bob is the new hand-drawn one now, with the ahoge, curly ends and new bangs. Anyone wearing the Bob gets it.",
- "made": "2026-12-27T13:48:03.672Z",
+ "version": "1.0.6",
+ "notes": "Tousled is the new hand-drawn one now, with a full round top, swept strands and flicked tails. Anyone wearing Tousled gets it.",
+ "made": "2026-12-27T14:51:42.899Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "4150f671c6131908b1091a50488a76bffefa341ee4affc4646a00f3e5c81cd86",
-   "size": 2312993
+   "sha256": "66121ee112e9a7c9a605cedc56db9f9f4ba9cb1709f2371fce839a8dbcb9c012",
+   "size": 2466774
   },
   {
    "path": "studio.css",
