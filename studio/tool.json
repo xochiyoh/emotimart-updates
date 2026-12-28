@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.12",
- "notes": "Three finished hairs: Braid and headscarf, Pigtails (the old Bunches, all new) and a real Shaved cut. And eyebrows: thin or thick, under Skin and eyes.",
- "made": "2026-12-28T00:38:14.701Z",
+ "version": "1.0.13",
+ "notes": "Choppy rebuilt: smooth full strands that sit close to the head. And two buns you can put on over any hair, under Headwear.",
+ "made": "2026-12-28T01:54:37.824Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "879141ead1a21ee458974de7e6d4efb34b0e708bba8c8d80d4e6487937a316b8",
-   "size": 6211043
+   "sha256": "d4e1e9e1096c6b11256ac9daba0e317291203004db9ed755092460f9d8b9d05d",
+   "size": 6282607
   },
   {
    "path": "studio.css",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "9f0bd00c3fbaf320805eb9798865c128a232fe4cdf9f8e9100ff1f4b5c6315d6",
-   "size": 1168422
+   "sha256": "6bcf78bb2af26e6ec8ea5b972788dc0ab3d3b6f891905e683056c7d6b9ba5182",
+   "size": 1170817
   }
  ]
 }
