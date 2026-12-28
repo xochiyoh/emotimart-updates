@@ -1,7 +1,7 @@
 {
- "version": "1.9.0",
- "notes": "Going out early on a Saturday is now a walk in daylight. Sentimart has one cart for all three aisles, paid for at the counter. A fruit seller joins the Wednesday market, and the fruit bowl on the kotatsu empties as you eat from it. The herb box stays at 403 overnight and comes back with a thank-you note, and you can learn where the old monitors came from. The pantry is the drawer under the coffee machine, sitting spots show up from anywhere on the street, and the bathroom is easy to reach again.",
- "date": "2026-12-25T17:56:03.393Z",
+ "version": "1.10.0",
+ "notes": "The people have arrived. Neighbours, sellers and strangers walk the streets in 3D, with umbrellas when it rains, and somebody different is out every night. Your neighbours walk up to you to talk, and the sellers wave you over to their stalls. Everybody has a new portrait and sprite with their own moods. Cooking, the balcony herbs, mending and homework are 3D games you do with your own hands. There's a much bigger options menu, full screen, an autosave after every night, and credits at the end.",
+ "date": "2026-12-28T22:27:06.265Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,218 @@
   },
   {
    "path": "index.html",
-   "sha256": "ff253b83c6e20bfc0c398c263f4b4979eccdc0c8675de9b73576fd1190fbdc58",
-   "size": 14342121
+   "sha256": "40c3b2522bb0297ee5bef22fbacc180e09f4949b4a42174cdf29fbaac7bca6a0",
+   "size": 14637229
+  },
+  {
+   "path": "people/bei-3d.json",
+   "sha256": "df2ee777a0862118c7dfd42ee96678534f81765e6126e89e5c6c1ee1aa1755f7",
+   "size": 342584
+  },
+  {
+   "path": "people/bei.json",
+   "sha256": "c30013e786b09cbf189c151f87992fa149a5c87b5cf667f64d456939c94b65ce",
+   "size": 158635
+  },
+  {
+   "path": "people/chen-3d.json",
+   "sha256": "d2b7ef497aef7b4403ef51be48ba156de35a260c6a6a4ef61f1a9e062b5af19d",
+   "size": 365944
+  },
+  {
+   "path": "people/chen.json",
+   "sha256": "7f61a86b3728c1d4e834d573063e04c52788df2465e98e54a20e75d1238b24c0",
+   "size": 135417
+  },
+  {
+   "path": "people/eggs-3d.json",
+   "sha256": "178a6c51d25523ca2e74ed03423a5d08cebf7f574bd18d4b786e88f4d616768f",
+   "size": 319548
+  },
+  {
+   "path": "people/eggs.json",
+   "sha256": "ed7ab504d0a19bd69261f9bfbd25443224f9d7ffc97c6b34bbfa58b7c3eef065",
+   "size": 171533
+  },
+  {
+   "path": "people/fish-3d.json",
+   "sha256": "cb3cd949b82a546860d2fc0f0212bcc857f15b283dd9e4a7ea30dfa34c2d18ee",
+   "size": 320728
+  },
+  {
+   "path": "people/fish.json",
+   "sha256": "e6f586246a124f025aefd780e17536879a1f035a22b133b50a765feb1844f031",
+   "size": 146807
+  },
+  {
+   "path": "people/fruit-3d.json",
+   "sha256": "5d85594292fc8b230dbf1181ab1731d593922d99cd180800c1e02a3751fe9039",
+   "size": 358276
+  },
+  {
+   "path": "people/fruit.json",
+   "sha256": "ce13ae8c03b5cb281952f0591f847be3239f36697deac9a5867a41b4969fd5d0",
+   "size": 173729
+  },
+  {
+   "path": "people/hao-3d.json",
+   "sha256": "b0fe0f982e56763c6c147828def5ff40d5e3848577785a3bfffaa1fc609ea65d",
+   "size": 393096
+  },
+  {
+   "path": "people/hao.json",
+   "sha256": "af37131de6ba49c14d4a5f9e779c46af7e52d70b6242dedfe907a31a2492b94e",
+   "size": 132629
+  },
+  {
+   "path": "people/hara-3d.json",
+   "sha256": "6a912deb5ae758f750f5bc0d2e0d0b3e782fefa2a1703ba0d382025313597033",
+   "size": 382400
+  },
+  {
+   "path": "people/hara.json",
+   "sha256": "72b07e4056a926ee7cf90ec93f5d5b99487d10840cdfb5baa6d8010441e2e166",
+   "size": 169057
+  },
+  {
+   "path": "people/haruka-3d.json",
+   "sha256": "a23951a4e97edaf3fafda997d286152c099d04fbc6e97df48504b82b73cd3ebf",
+   "size": 361844
+  },
+  {
+   "path": "people/haruka.json",
+   "sha256": "c556ecc995603667dd8da8cb73a95ff833580a9aa74dd4b83529683498837649",
+   "size": 172061
+  },
+  {
+   "path": "people/hsu-3d.json",
+   "sha256": "4819a174d74df5d721b8c787970c4025debe798523c80c1e80f7f147f7ffbca1",
+   "size": 344476
+  },
+  {
+   "path": "people/hsu.json",
+   "sha256": "2c6ca63373feb1be6484cd8a242463461c96d019d014257a35fa6d0e942770a3",
+   "size": 213519
+  },
+  {
+   "path": "people/kuo-3d.json",
+   "sha256": "c6725f60bb882a2fc0c3f57ab7f50317023435c1ccdf40a21b9ab28c098d33af",
+   "size": 375024
+  },
+  {
+   "path": "people/kuo.json",
+   "sha256": "89300331f43450e720f5b2f826e3679519c10d4db37ad8fc4880eb1cab989af4",
+   "size": 156005
+  },
+  {
+   "path": "people/lin-3d.json",
+   "sha256": "16eda9cd3b10137cd5a06e275baa42baa92c64d3ecfe469f1f70341d78c8c4fa",
+   "size": 439344
+  },
+  {
+   "path": "people/lin.json",
+   "sha256": "4cb5ba4b51e8d73a4e7ea960c814353cea2fa78f6818f974349c8b704ab9f1e8",
+   "size": 148695
+  },
+  {
+   "path": "people/meihua-3d.json",
+   "sha256": "6de5e279b85f7a18892dfe750f491ee99010b04b9078906d31d193c209b3f529",
+   "size": 343500
+  },
+  {
+   "path": "people/meihua.json",
+   "sha256": "9eee0b053fcf3269d33046629b289f39ebbe833070fcd7f6aa9ae2bb8b7fd084",
+   "size": 135714
+  },
+  {
+   "path": "people/momo-3d.json",
+   "sha256": "87d52a882408ee3b30df8dfb7f50336b5430f8ecea0d7054035b81e12e1a955c",
+   "size": 359304
+  },
+  {
+   "path": "people/momo.json",
+   "sha256": "cd8ebac6a8ad84947f72b307b5a39f0808b1d4faa697a8d60bfd877f996bbc9d",
+   "size": 166666
+  },
+  {
+   "path": "people/mori-3d.json",
+   "sha256": "824b539daaa8bb2d95c3d55b91b09f0ce12e644e5a6645610d283ca56dad7e26",
+   "size": 370396
+  },
+  {
+   "path": "people/mori.json",
+   "sha256": "242b5d6ed2d3e397cce58f93b72f8fbb763cfd4cd6062d8a1d2ac77e60b5ef6b",
+   "size": 137862
+  },
+  {
+   "path": "people/ota-3d.json",
+   "sha256": "c63cb10944eeb2466ceec01c476967e29fe6430aca779af6351d2bb9c1c3a7e3",
+   "size": 336728
+  },
+  {
+   "path": "people/ota.json",
+   "sha256": "1e4263d7044c81cc1a13de523ee32709472ed6887e380d530a04d0cc4b214afd",
+   "size": 161221
+  },
+  {
+   "path": "people/photog-3d.json",
+   "sha256": "acc524f0bb6b7e31df10f275b88976ebe95723a2b80c07a3d71f7fc94058bd3e",
+   "size": 336320
+  },
+  {
+   "path": "people/photog.json",
+   "sha256": "d3146055b1b7cedcd3a6774f7889dc3560ae2d352a2835d4af72adad666975bb",
+   "size": 135906
+  },
+  {
+   "path": "people/pickle-3d.json",
+   "sha256": "21e2940efad9c988e63f13a89ead8c1d15666b01551ecb240081d3f29e7f995f",
+   "size": 395284
+  },
+  {
+   "path": "people/pickle.json",
+   "sha256": "805ca86c239dddae8a0d45e3269cf2489cca11567f7a8fad854ddcd4b41af36d",
+   "size": 176682
+  },
+  {
+   "path": "people/rev-3d.json",
+   "sha256": "239b59ecc61bce60bc482dbfebaf535ed32d9c5b7f9feb2c2d572bd1455aeda3",
+   "size": 421000
+  },
+  {
+   "path": "people/rev.json",
+   "sha256": "bfa0c06bfd311779502a2ec0155d0e3995d717cd06e2263d0f09821f05bfbe17",
+   "size": 147479
+  },
+  {
+   "path": "people/rice-3d.json",
+   "sha256": "6b22b84f8e76671b5549be3bd57fded495a8a1bf75b3dfde319ffd872cb2c8ff",
+   "size": 361620
+  },
+  {
+   "path": "people/rice.json",
+   "sha256": "9955da244e4af55dd7a8137ad6ff50fe0ff609a5ba849ef9bd49e58a9759a930",
+   "size": 129181
+  },
+  {
+   "path": "people/veg-3d.json",
+   "sha256": "e311c2a763433a619ce2435e2c74a0f3a6253029402fc52776385910a0e0a2d6",
+   "size": 342372
+  },
+  {
+   "path": "people/veg.json",
+   "sha256": "df8d1ba265f8e4caae15621fd02b2aaddb3b9fdd46866dcdc76d288405efebbf",
+   "size": 163542
+  },
+  {
+   "path": "people/wei-3d.json",
+   "sha256": "7c558542b5abf7857d170adaa53be1d6e388273ee4a1121ca4ee75674f813376",
+   "size": 379672
+  },
+  {
+   "path": "people/wei.json",
+   "sha256": "970940055303a89cb8906ac59a7496f8744edbc9097d063e7a996c7ef85e29de",
+   "size": 150637
   },
   {
    "path": "sprites/README.txt",
