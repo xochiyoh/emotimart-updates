@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.14",
- "notes": "Clothes: no fold marks on trousers and shorts, pleated skirts flare smoothly, bigger roll on the rolled-up trousers",
- "made": "2026-12-28T04:15:30.264Z",
+ "version": "1.0.15",
+ "notes": "Clothes: three backpacks that long hair drapes over, an Accessories slot with boba to carry, hats that sit higher, 八八 on the cap and T-shirt, 囍 on the puffer, thicker jackets, taller ankle socks, straight rain boots",
+ "made": "2026-12-28T08:28:45.764Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "c9ebe63bbbf9da2ee734fa418647780c9a9b7b270733fadeebd0c1a6cc1acd7f",
-   "size": 6319959
+   "sha256": "ff4300fae0b8c2a6643399a7e60d95464e9cbe55bdf1e63eb5d708ec6cc6b1d0",
+   "size": 6867894
   },
   {
    "path": "studio.css",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "6bcf78bb2af26e6ec8ea5b972788dc0ab3d3b6f891905e683056c7d6b9ba5182",
-   "size": 1170817
+   "sha256": "dd602cfc7ae259758f24d9f537292aba5e84473ecdae855ae63e27617325fc11",
+   "size": 1174857
   }
  ]
 }
