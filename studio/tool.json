@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.17",
- "notes": "Six walks to choose from in the character maker, and no more leg stutter. Endings you can edit, and new ones you can write.",
- "made": "2026-12-28T17:05:10.787Z",
+ "version": "1.0.18",
+ "notes": "Build each character three ways: 3D look, sprite and portrait, kept matching or not. Four eye shapes, two more eyebrows, 13 new pairs of glasses, a better face mask, crossed laces on the work boots, a sewn-on shirt collar, and smoother hair tops.",
+ "made": "2026-12-28T20:39:36.329Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,18 +56,18 @@
   },
   {
    "path": "people.pack",
-   "sha256": "ff4300fae0b8c2a6643399a7e60d95464e9cbe55bdf1e63eb5d708ec6cc6b1d0",
-   "size": 6867894
+   "sha256": "b5f933f8f93d47ed8eb5275f79b723efe70dc1f3e2ad85d7c7ef3618a3e27ad8",
+   "size": 7566395
   },
   {
    "path": "studio.css",
-   "sha256": "80ca1182e77fb9bd0fcafd7841792f02806c735398c867c65da9b877243bb580",
-   "size": 95176
+   "sha256": "2e7ad3b5800a19a4c05d191fcf0f8b5c813e4be7fdd033fcdbc6b6c19c1f2817",
+   "size": 98834
   },
   {
    "path": "studio.js",
-   "sha256": "636cd73e312284b3c965440d18deab59c644474f664837c0377a8f5c34083418",
-   "size": 1337321
+   "sha256": "4cfc6c618f29cd67e0b23123ce5803cc26b6cd83e7997f5cd04c3e66c276e573",
+   "size": 1369904
   }
  ]
 }
