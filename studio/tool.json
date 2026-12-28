@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.13",
- "notes": "Choppy rebuilt: smooth full strands that sit close to the head. And two buns you can put on over any hair, under Headwear.",
- "made": "2026-12-28T01:54:37.824Z",
+ "version": "1.0.14",
+ "notes": "Clothes: no fold marks on trousers and shorts, pleated skirts flare smoothly, bigger roll on the rolled-up trousers",
+ "made": "2026-12-28T04:15:30.264Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "d4e1e9e1096c6b11256ac9daba0e317291203004db9ed755092460f9d8b9d05d",
-   "size": 6282607
+   "sha256": "c9ebe63bbbf9da2ee734fa418647780c9a9b7b270733fadeebd0c1a6cc1acd7f",
+   "size": 6319959
   },
   {
    "path": "studio.css",
