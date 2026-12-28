@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.11",
- "notes": "New Long hair with swept bangs and a full back, and a new Bob and headscarf with blunt bangs.",
- "made": "2026-12-27T21:51:39.827Z",
+ "version": "1.0.12",
+ "notes": "Three finished hairs: Braid and headscarf, Pigtails (the old Bunches, all new) and a real Shaved cut. And eyebrows: thin or thick, under Skin and eyes.",
+ "made": "2026-12-28T00:38:14.701Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -56,8 +56,8 @@
   },
   {
    "path": "people.pack",
-   "sha256": "5111c18bc96c7db6288c22ffb2c2e961e05013a91b9e12de5b8283ce87f4d600",
-   "size": 5027087
+   "sha256": "879141ead1a21ee458974de7e6d4efb34b0e708bba8c8d80d4e6487937a316b8",
+   "size": 6211043
   },
   {
    "path": "studio.css",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "9af965a9599a105e059a9d27b79fb4d6892e68b73043f1a56112c3ea267b98f8",
-   "size": 1166521
+   "sha256": "9f0bd00c3fbaf320805eb9798865c128a232fe4cdf9f8e9100ff1f4b5c6315d6",
+   "size": 1168422
   }
  ]
 }
