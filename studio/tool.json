@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.18",
- "notes": "Build each character three ways: 3D look, sprite and portrait, kept matching or not. Four eye shapes, two more eyebrows, 13 new pairs of glasses, a better face mask, crossed laces on the work boots, a sewn-on shirt collar, and smoother hair tops.",
- "made": "2026-12-28T20:39:36.329Z",
+ "version": "1.0.19",
+ "notes": "Everybody in the game has a 3D look, a sprite and a portrait of their own, with their own walk and pose. The six market sellers, the case reviewer and the photographer are separate people now.",
+ "made": "2026-12-28T21:21:36.242Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "4cfc6c618f29cd67e0b23123ce5803cc26b6cd83e7997f5cd04c3e66c276e573",
-   "size": 1369904
+   "sha256": "d36b8da1f03bca8dc289b0c91a31a30ad775f8e22c1598ec55a06d339bce5101",
+   "size": 1436899
   }
  ]
 }
