@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.19",
- "notes": "Everybody in the game has a 3D look, a sprite and a portrait of their own, with their own walk and pose. The six market sellers, the case reviewer and the photographer are separate people now.",
- "made": "2026-12-28T21:21:36.242Z",
+ "version": "1.0.20",
+ "notes": "Little machines: the pet, Boss Wen's shop and Master Kuei are in the story map, the script and the characters, ready to edit. Automatic playthroughs finish again.",
+ "made": "2026-12-29T01:40:07.401Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "d36b8da1f03bca8dc289b0c91a31a30ad775f8e22c1598ec55a06d339bce5101",
-   "size": 1436899
+   "sha256": "e0ff1b247c266f36f3af333049b77deb5a25ba3c7b4e8edec646c54585f0626b",
+   "size": 1442700
   }
  ]
 }
