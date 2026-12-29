@@ -1,7 +1,7 @@
 {
- "version": "1.10.0",
- "notes": "The people have arrived. Neighbours, sellers and strangers walk the streets in 3D, with umbrellas when it rains, and somebody different is out every night. Your neighbours walk up to you to talk, and the sellers wave you over to their stalls. Everybody has a new portrait and sprite with their own moods. Cooking, the balcony herbs, mending and homework are 3D games you do with your own hands. There's a much bigger options menu, full screen, an autosave after every night, and credits at the end.",
- "date": "2026-12-28T22:27:06.265Z",
+ "version": "1.11.0",
+ "notes": "Little machines. A new shop on the main road, open from the third night, where you can adopt an android in the shape of a small animal: six kinds, three coats each, and habits left over from whoever had it before. Stroke it, feed it, play with it, teach it tricks, dress it and photograph it. Clear out the cupboard to make it a bedroom, take it out with you, or carry it to work in a chick keychain. Save up for the upgrade disc, and after that, for Master Kuei.",
+ "date": "2026-12-29T01:11:10.631Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "40c3b2522bb0297ee5bef22fbacc180e09f4949b4a42174cdf29fbaac7bca6a0",
-   "size": 14637229
+   "sha256": "e18d104723f214829dc62ec2e7637ff13ebbf244d82ad40d9f82ad73d8e83aaf",
+   "size": 15020060
   },
   {
    "path": "people/bei-3d.json",
@@ -119,6 +119,16 @@
    "size": 213519
   },
   {
+   "path": "people/kuei-3d.json",
+   "sha256": "6daabf9ea376cb82f8da6c682dbc84a08e21a6018ac78656253500bbed2f7532",
+   "size": 369132
+  },
+  {
+   "path": "people/kuei.json",
+   "sha256": "c71e4d87bedd8636577ed0142d20a0e23c44930cb62dcd122043c2083722af80",
+   "size": 181858
+  },
+  {
    "path": "people/kuo-3d.json",
    "sha256": "c6725f60bb882a2fc0c3f57ab7f50317023435c1ccdf40a21b9ab28c098d33af",
    "size": 375024
@@ -179,6 +189,76 @@
    "size": 161221
   },
   {
+   "path": "people/pet-bear-up.json",
+   "sha256": "1093d60757cd728386ed40f4594a1acdee2f795b944a0b5897dfbcf551992b4b",
+   "size": 688798
+  },
+  {
+   "path": "people/pet-bear.json",
+   "sha256": "eebf5fc854aa312a74b648b3b860187ff6c524fa9ec3cb55750eafd27aba7ae9",
+   "size": 534241
+  },
+  {
+   "path": "people/pet-cat-up.json",
+   "sha256": "4331546ca114295d4ea7f6659c96b16d523b5c874b91ae5ee07a4fa0472927d6",
+   "size": 831247
+  },
+  {
+   "path": "people/pet-cat.json",
+   "sha256": "d66f0dae9f54d4f62cb14d4c1609652470b2e27453adeca29f362d950a755852",
+   "size": 608245
+  },
+  {
+   "path": "people/pet-dog-up.json",
+   "sha256": "05170ce88809933a6a752c9deda933a49b6c982509612f0ae6b60413cbf38c4d",
+   "size": 734259
+  },
+  {
+   "path": "people/pet-dog.json",
+   "sha256": "2de8857bd5aba5a3b06292ba089386ed85fec4063aff4f3fbb25d2c0525c954e",
+   "size": 593978
+  },
+  {
+   "path": "people/pet-fox-up.json",
+   "sha256": "d499a78ca93ba685b57d3870293ba264cf6ef150dbfd6627343aa49911408fdb",
+   "size": 800292
+  },
+  {
+   "path": "people/pet-fox.json",
+   "sha256": "50c2aa03a0a141ef84822d1619ac7f8ad4d858d98bfd71b1f4c5a2214f418cd6",
+   "size": 570838
+  },
+  {
+   "path": "people/pet-pangolin-up.json",
+   "sha256": "4bb5d478da07076c67b653aedb50de86d5b1ec334c9641273f515b3bf8e9f1d6",
+   "size": 1213643
+  },
+  {
+   "path": "people/pet-pangolin.json",
+   "sha256": "0ef1e931626ef7099e0bfa595d862669da6fb6e41eb0aa1bc37e7dea1b232598",
+   "size": 1277196
+  },
+  {
+   "path": "people/pet-rabbit-up.json",
+   "sha256": "1ecf4818ee662ee156bb4f49a44025ec0c74abe37ea6ff366bce546958f75165",
+   "size": 775933
+  },
+  {
+   "path": "people/pet-rabbit.json",
+   "sha256": "601fe963b052a6bc034eca39fe6b49953bc659c5db5f6e090f4252f173e46b91",
+   "size": 592692
+  },
+  {
+   "path": "people/pet-set-kuei.json",
+   "sha256": "14e2edd1ecca5de2ab755cc6e0075006475666b8a92ad343ed4dd9c93d1f81d0",
+   "size": 66858
+  },
+  {
+   "path": "people/pet-set-shop.json",
+   "sha256": "95bb5246d1051f18ba0d344821fc4e3ed2e90de258c86844a886756e6aca2304",
+   "size": 102678
+  },
+  {
    "path": "people/photog-3d.json",
    "sha256": "acc524f0bb6b7e31df10f275b88976ebe95723a2b80c07a3d71f7fc94058bd3e",
    "size": 336320
@@ -237,6 +317,16 @@
    "path": "people/wei.json",
    "sha256": "970940055303a89cb8906ac59a7496f8744edbc9097d063e7a996c7ef85e29de",
    "size": 150637
+  },
+  {
+   "path": "people/wen-3d.json",
+   "sha256": "36e7aa35604ec66ce2a63f70e14d22a3a8fe32f7a3f9e674b5acf71a68f3605f",
+   "size": 347516
+  },
+  {
+   "path": "people/wen.json",
+   "sha256": "408d5d6191b58289745885a432c851227b730180527b4a46fff24cef81fd8984",
+   "size": 178097
   },
   {
    "path": "sprites/README.txt",
