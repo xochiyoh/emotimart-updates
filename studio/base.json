@@ -1,9 +1,9 @@
 {
  "name": "Pathos",
- "live": "1.14.0",
- "made": "2027-01-01T21:28:20.235Z",
- "size": 16047620,
- "sha": "58193b96d981effdbb771da03b05b0b5957d80e60ae1fa9c9b43a2ab3b58c4b8",
+ "live": "1.15.0",
+ "made": "2027-01-01T23:13:07.222Z",
+ "size": 16315942,
+ "sha": "61e1f2e931a6713f5f9a0eec354b8ff4b5f8ea057f617adf3dfe0c9c767695a6",
  "ahead": false,
  "files": [
   {
@@ -175,12 +175,28 @@
    "sha256": "2de8857bd5aba5a3b06292ba089386ed85fec4063aff4f3fbb25d2c0525c954e"
   },
   {
+   "path": "people/pet-ferret-up.json",
+   "sha256": "25ab66d24c7d15d4e6cb38e608fd95703744d0a51671dc6469d48441fe1b9266"
+  },
+  {
+   "path": "people/pet-ferret.json",
+   "sha256": "72d9863d86a6e1275d12c4d6f7534acfe159900c5a28df9fc8794252e612e254"
+  },
+  {
    "path": "people/pet-fox-up.json",
    "sha256": "d499a78ca93ba685b57d3870293ba264cf6ef150dbfd6627343aa49911408fdb"
   },
   {
    "path": "people/pet-fox.json",
    "sha256": "50c2aa03a0a141ef84822d1619ac7f8ad4d858d98bfd71b1f4c5a2214f418cd6"
+  },
+  {
+   "path": "people/pet-panda-up.json",
+   "sha256": "5333862a1f1a57416ce8aa75bb66e1d3a6cbb104c77872d0327f61eeb557a0bd"
+  },
+  {
+   "path": "people/pet-panda.json",
+   "sha256": "1e780e09d6b36cb8804b8e09ff6830bfb8a6042ca528a4ab92a6cccba657acfb"
   },
   {
    "path": "people/pet-pangolin-up.json",
@@ -199,12 +215,12 @@
    "sha256": "601fe963b052a6bc034eca39fe6b49953bc659c5db5f6e090f4252f173e46b91"
   },
   {
-   "path": "people/pet-set-kuei.json",
-   "sha256": "14e2edd1ecca5de2ab755cc6e0075006475666b8a92ad343ed4dd9c93d1f81d0"
-  },
-  {
    "path": "people/pet-set-shop.json",
    "sha256": "95bb5246d1051f18ba0d344821fc4e3ed2e90de258c86844a886756e6aca2304"
+  },
+  {
+   "path": "people/pet-set-yunmo.json",
+   "sha256": "e8b3e667f58b2375273de916bcd1890543f949731ce8791bc40f47c06c02eb6c"
   },
   {
    "path": "people/photog-3d.json",
@@ -221,6 +237,10 @@
   {
    "path": "people/pickle.json",
    "sha256": "805ca86c239dddae8a0d45e3269cf2489cca11567f7a8fad854ddcd4b41af36d"
+  },
+  {
+   "path": "people/pixikin.json",
+   "sha256": "c8afc020459f9fbeacb79b4feec0fb0ca349f80b9ec25558b58db82c842947e2"
   },
   {
    "path": "people/rev-3d.json",

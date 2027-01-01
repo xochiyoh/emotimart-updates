@@ -1,3 +1,3 @@
 # Pathos updates
 Live update files for the installed Pathos app. The game checks `update.json` here and downloads changed files.
-Current version: **1.14.0**. Chapter 4: the roof garden. Plant, pick, dry, brew, cook and roll pills, with orders at your door, the Sprout app, your own workbench, and five new scenes
+Current version: **1.15.0**. Chapter 5: small animals. Take one home, teach it on the table, then build its body with Su laoshi. Two new animals, and a page for yours on your phone.
