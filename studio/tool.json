@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.22",
- "notes": "Chapter 3's warehouse has its own pages: the board, the managers, ranks and tools, the break room, Jiaze, the second shift, working from home and the weather. It carries game 1.13.0.",
- "made": "2027-01-01T19:22:26.927Z",
+ "version": "1.0.23",
+ "notes": "Chapter 4's roof has its own pages: every plant, how it's picked and what it makes, customers, Minhua's friends, upgrades and bees, the Sprout app, and all the numbers. It carries game 1.14.0.",
+ "made": "2027-01-01T21:29:15.042Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "26100cc599dd9ff3c45525d5b181ce2b99407a61bdf7d719e2a8b26379e1d317",
-   "size": 2138592
+   "sha256": "662932371c2de53812bd368749359352d6278439b7cbb4a73b6b4b21ab8dbe03",
+   "size": 2151980
   }
  ]
 }
