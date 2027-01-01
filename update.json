@@ -1,7 +1,7 @@
 {
- "version": "1.13.0",
- "notes": "Chapter 3: a whole month at Warehouse 7. Pick your shift off the board, pack at five stations, get through the breaks, and get to know the manager. And there's weather now, everywhere.",
- "date": "2027-01-01T19:21:50.876Z",
+ "version": "1.14.0",
+ "notes": "Chapter 4: the roof garden. Plant, pick, dry, brew, cook and roll pills, with orders at your door, the Sprout app, your own workbench, and five new scenes",
+ "date": "2027-01-01T21:28:20.204Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "b4fc01fa3637876f4505ced61cdf22fd3ff6b190639885798acfa0b1170ab3d2",
-   "size": 15704062
+   "sha256": "58193b96d981effdbb771da03b05b0b5957d80e60ae1fa9c9b43a2ab3b58c4b8",
+   "size": 16047620
   },
   {
    "path": "people/bei-3d.json",
