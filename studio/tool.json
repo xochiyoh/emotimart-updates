@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.23",
- "notes": "Chapter 4's roof has its own pages: every plant, how it's picked and what it makes, customers, Minhua's friends, upgrades and bees, the Sprout app, and all the numbers. It carries game 1.14.0.",
- "made": "2027-01-01T21:29:15.042Z",
+ "version": "1.0.24",
+ "notes": "Chapter 5's mechanic has its own page: every word, job and part. Works from game 1.15.0.",
+ "made": "2027-01-01T23:14:01.477Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "662932371c2de53812bd368749359352d6278439b7cbb4a73b6b4b21ab8dbe03",
-   "size": 2151980
+   "sha256": "08fddf1e1f0f9b65b1c15b1c566f054b2a2c70e7402e675ee6683f91eb20b58c",
+   "size": 2167170
   }
  ]
 }
