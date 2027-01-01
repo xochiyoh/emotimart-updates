@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.20",
- "notes": "Little machines: the pet, Boss Wen's shop and Master Kuei are in the story map, the script and the characters, ready to edit. Automatic playthroughs finish again.",
- "made": "2026-12-29T01:40:07.401Z",
+ "version": "1.0.21",
+ "notes": "Ten chapters, each with its plot, side quests and mechanic. Chapter 2 has pages for every picture, recording, present, date, kiss, touch and text, and it carries game 1.12.0.",
+ "made": "2027-01-01T18:10:36.749Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "2e7ad3b5800a19a4c05d191fcf0f8b5c813e4be7fdd033fcdbc6b6c19c1f2817",
-   "size": 98834
+   "sha256": "0ce5228af78cdd6ea87c642429f3fb56632d0a8d2d44ee5eef7150878bc53f8b",
+   "size": 110272
   },
   {
    "path": "studio.js",
-   "sha256": "e0ff1b247c266f36f3af333049b77deb5a25ba3c7b4e8edec646c54585f0626b",
-   "size": 1442700
+   "sha256": "56cd848d971105d03ecf5a512312dca23323b4042fe58edf64d8001999502837",
+   "size": 2129344
   }
  ]
 }
