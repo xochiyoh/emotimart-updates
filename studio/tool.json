@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.21",
- "notes": "Ten chapters, each with its plot, side quests and mechanic. Chapter 2 has pages for every picture, recording, present, date, kiss, touch and text, and it carries game 1.12.0.",
- "made": "2027-01-01T18:10:36.749Z",
+ "version": "1.0.22",
+ "notes": "Chapter 3's warehouse has its own pages: the board, the managers, ranks and tools, the break room, Jiaze, the second shift, working from home and the weather. It carries game 1.13.0.",
+ "made": "2027-01-01T19:22:26.927Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "0ce5228af78cdd6ea87c642429f3fb56632d0a8d2d44ee5eef7150878bc53f8b",
-   "size": 110272
+   "sha256": "c8b26046e25fe3ed808158180c5065eca15b1ff9e46dfea6947c55f3c8cbae58",
+   "size": 110371
   },
   {
    "path": "studio.js",
-   "sha256": "56cd848d971105d03ecf5a512312dca23323b4042fe58edf64d8001999502837",
-   "size": 2129344
+   "sha256": "26100cc599dd9ff3c45525d5b181ce2b99407a61bdf7d719e2a8b26379e1d317",
+   "size": 2138592
   }
  ]
 }
