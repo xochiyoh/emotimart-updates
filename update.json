@@ -1,7 +1,7 @@
 {
- "version": "1.11.0",
- "notes": "Little machines. A new shop on the main road, open from the third night, where you can adopt an android in the shape of a small animal: six kinds, three coats each, and habits left over from whoever had it before. Stroke it, feed it, play with it, teach it tricks, dress it and photograph it. Clear out the cupboard to make it a bedroom, take it out with you, or carry it to work in a chick keychain. Save up for the upgrade disc, and after that, for Master Kuei.",
- "date": "2026-12-29T01:11:10.631Z",
+ "version": "1.12.0",
+ "notes": "The story is now ten chapters. Chapter 1 is rebuilt around making the flat yours, and chapter 2 is all new: a month of falling in love with Hotaru. The story starts again from day 1.",
+ "date": "2027-01-01T18:07:29.936Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "e18d104723f214829dc62ec2e7637ff13ebbf244d82ad40d9f82ad73d8e83aaf",
-   "size": 15020060
+   "sha256": "96ca48117377a0966d73a6fbe82728bb1c1b6b495d9ededa1899bb6b5b4abf83",
+   "size": 15586003
   },
   {
    "path": "people/bei-3d.json",

@@ -1,3 +1,3 @@
 # Pathos updates
 Live update files for the installed Pathos app. The game checks `update.json` here and downloads changed files.
-Current version: **1.11.0**. Little machines. A new shop on the main road, open from the third night, where you can adopt an android in the shape of a small animal: six kinds, three coats each, and habits left over from whoever had it before. Stroke it, feed it, play with it, teach it tricks, dress it and photograph it. Clear out the cupboard to make it a bedroom, take it out with you, or carry it to work in a chick keychain. Save up for the upgrade disc, and after that, for Master Kuei.
+Current version: **1.12.0**. The story is now ten chapters. Chapter 1 is rebuilt around making the flat yours, and chapter 2 is all new: a month of falling in love with Hotaru. The story starts again from day 1.
