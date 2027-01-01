@@ -1,7 +1,7 @@
 {
- "version": "1.12.0",
- "notes": "The story is now ten chapters. Chapter 1 is rebuilt around making the flat yours, and chapter 2 is all new: a month of falling in love with Hotaru. The story starts again from day 1.",
- "date": "2027-01-01T18:07:29.936Z",
+ "version": "1.13.0",
+ "notes": "Chapter 3: a whole month at Warehouse 7. Pick your shift off the board, pack at five stations, get through the breaks, and get to know the manager. And there's weather now, everywhere.",
+ "date": "2027-01-01T19:21:50.876Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "96ca48117377a0966d73a6fbe82728bb1c1b6b495d9ededa1899bb6b5b4abf83",
-   "size": 15586003
+   "sha256": "b4fc01fa3637876f4505ced61cdf22fd3ff6b190639885798acfa0b1170ab3d2",
+   "size": 15704062
   },
   {
    "path": "people/bei-3d.json",
