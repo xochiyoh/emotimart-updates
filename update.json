@@ -1,7 +1,7 @@
 {
- "version": "1.19.0",
- "notes": "A new developer menu: jump to any chapter, day, scene or side quest, move about the city, change your save, and edit any line in the game. Search it with Ctrl+K.",
- "date": "2027-01-02T03:38:53.064Z",
+ "version": "1.20.0",
+ "notes": "The city is tighter, brighter and wetter: neon, lanterns and reflections. A new hover scooter with your own hands on the bars. Your parcel box walks behind you, and floats along when you tell it to latch (L). Give people a lift, and they'll talk to you from the back seat.",
+ "date": "2027-01-02T04:56:57.045Z",
  "files": [
   {
    "path": "city/signs.webp",
@@ -70,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "425e2853fe7aa47645cce696c26dbcbca3cbc548decefd6d3e76a2525f4ec56f",
-   "size": 13244622
+   "sha256": "b81d7a000fdaa628d6f4503ea94ac5630e990a2636e0230072bdbf54fe5b28ed",
+   "size": 13410780
   },
   {
    "path": "people/bei-3d.json",
