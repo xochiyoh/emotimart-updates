@@ -1,7 +1,7 @@
 {
- "version": "1.24.0",
- "notes": "Chapter 8: Camak and the hostel. Do up eight rooms, run the desk, hire people, and go quiet",
- "date": "2027-01-02T14:24:42.647Z",
+ "version": "1.24.1",
+ "notes": "Small wording fixes in the chapters",
+ "date": "2027-01-02T14:25:11.006Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "3f294649fb8f0795ad552094feb15f8269015cdb327885389d0ebc2804e74f02",
-   "size": 13982782
+   "sha256": "e3573b6f2064a71a6c1396016694cfbecd52617426369da7dbecfc4d7d708981",
+   "size": 13982811
   },
   {
    "path": "people/bei-3d.json",
