@@ -1,3 +1,3 @@
 # Pathos updates
 Live update files for the installed Pathos app. The game checks `update.json` here and downloads changed files.
-Current version: **1.16.0**. Your Pixikin can be petted, hugged, carried and played with. Four new games with it, two for the small one, and it answers when you boop its nose.
+Current version: **1.17.0**. Chapter 6, part 1: an open city. Ride a hover scooter for Morimoto, deliver to 24 doors, climb to the roofs, cross the bridges, ride the wires, and find the market under the street.

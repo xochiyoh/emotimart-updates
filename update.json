@@ -1,8 +1,53 @@
 {
- "version": "1.16.0",
- "notes": "Your Pixikin can be petted, hugged, carried and played with. Four new games with it, two for the small one, and it answers when you boop its nose.",
- "date": "2027-01-02T00:30:32.594Z",
+ "version": "1.17.0",
+ "notes": "Chapter 6, part 1: an open city. Ride a hover scooter for Morimoto, deliver to 24 doors, climb to the roofs, cross the bridges, ride the wires, and find the market under the street.",
+ "date": "2027-01-02T02:27:59.685Z",
  "files": [
+  {
+   "path": "city/signs.webp",
+   "sha256": "438fdb5a79fb4de64422436fc03a63686d802c42415f91d7fcb109b6266f6eed",
+   "size": 225060
+  },
+  {
+   "path": "city/walk-lane-day.webp",
+   "sha256": "7e823ecfbdf901ef034a7502d680533237259fdf679c2f247c9c7a47e99318d2",
+   "size": 451400
+  },
+  {
+   "path": "city/walk-lane.webp",
+   "sha256": "af1cd07c5f50f00fd68b5e0953cacbfdf3e0afdadc1c08380e3aa6efeefb9c0d",
+   "size": 462272
+  },
+  {
+   "path": "city/walk-main.webp",
+   "sha256": "aa431804cf60aa9283156f90bc6f9c0bfa9a49d05a7f987c5fb9fafc1f92de19",
+   "size": 579390
+  },
+  {
+   "path": "city/walk-print0.webp",
+   "sha256": "aa8e115d79e311a7548585b236884e46cdf19c21f813e711e5e77ba1319b4176",
+   "size": 395940
+  },
+  {
+   "path": "city/walk-print1.webp",
+   "sha256": "c4c9ab9e564ff253ae99290d2b3e7c979c92b7d4593731c658452dad6b33ba02",
+   "size": 326414
+  },
+  {
+   "path": "city/walk-sat-day.webp",
+   "sha256": "a7a4e7725ce9616a44e249c45a659b1a9104e054885043e075466a4b8446cccb",
+   "size": 97372
+  },
+  {
+   "path": "city/walk-sat.webp",
+   "sha256": "f9b3b63edd40e57705f12074ae10d24354907f1cd734e41ab2c048477057dd58",
+   "size": 77286
+  },
+  {
+   "path": "city/walk-tiles.webp",
+   "sha256": "2667b911fb775328025d9a98df63c3d22ad4e71cb2b0334cb147e307a8bd32ff",
+   "size": 345064
+  },
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
    "sha256": "69a2ee93cdfa8fcccec3beed92a9a8c15e4ef6ea7442aa921d83e9180c552423",
@@ -25,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "2308c3296fb66be38c342d81bd5ac14dbfe06acab65db03efb0182e630b9aa87",
-   "size": 16372091
+   "sha256": "82540e2c05166d0626062a76d2802368057b21aab08199b744a71b4d016f3685",
+   "size": 13068473
   },
   {
    "path": "people/bei-3d.json",
