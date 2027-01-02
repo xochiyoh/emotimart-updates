@@ -1,7 +1,7 @@
 {
- "version": "1.22.0",
- "notes": "Downtown and Hikari are proper streets again, down their own alleys. The city opens in chapter 6. New: the bus, the Elsewhere boxes, ladders on every block, and riding up any wall with the grips. Walking feels like walking.",
- "date": "2027-01-02T07:47:53.326Z",
+ "version": "1.23.0",
+ "notes": "Chapter 7 is here: a month with Ji-eun on the harbour. Fish with a rod, dive, lift pots, go out with a fire on the bow, get it all ready, and run the stall at night. Her story, and five side quests. New clothes for your Kincom, new looks for the HoloHearth, a fish tank, and a fish that talks. The night market's moved down next to the water.",
+ "date": "2027-01-02T12:28:19.161Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "9223c26b922fd41a94a81badfecfe290049cedeb88fecb2f1ad9071a826d3355",
-   "size": 13553798
+   "sha256": "1e16bfb89e6a4d7b83f38685904d480397164eb9313c3a58b1bb8005af8a5132",
+   "size": 13777754
   },
   {
    "path": "people/bei-3d.json",
