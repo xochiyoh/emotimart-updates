@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.1.4",
- "notes": "The new street pictures, in the studio's own copy of the game",
- "made": "2027-01-02T07:49:53.812Z",
+ "version": "1.2.0",
+ "notes": "A spell check, and the GitHub key problem is fixed (that part needs the new download)",
+ "made": "2027-01-02T08:18:19.006Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "3a8fed4bbdc5fd3b5ba0047ba61e2e1e3eed7399fbba1c5c566a314f84a02ac0",
-   "size": 129227
+   "sha256": "d88fff857956ac27a2152af8011340ec26ad85e8d95d8b7f45db8999ea827374",
+   "size": 131141
   },
   {
    "path": "studio.js",
-   "sha256": "fce7985ac36aa111a5c7e2a73844800a5f224091ad9b7378cd7d28e5340e5a04",
-   "size": 6127673
+   "sha256": "2d2770857a07687013f076e314f1b8607beda2a2962cbe5581f432aabdc70440",
+   "size": 6737790
   }
  ]
 }
