@@ -1,7 +1,7 @@
 {
- "version": "1.20.1",
- "notes": "The tram wires run down the middle of the road now, above the signs, so you can ride the whole street. Your Pixikin sits up properly in the sidecar.",
- "date": "2027-01-02T05:47:34.513Z",
+ "version": "1.21.0",
+ "notes": "Play with a controller: menus, scenes, home, the roof, the city and the scooter. There is a Controller page in Options. Words, people and the picture can now move in new ways, ready for new scenes.",
+ "date": "2027-01-02T06:28:42.377Z",
  "files": [
   {
    "path": "city/signs.webp",
@@ -70,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "36b508989e37bf918d37a22a120f589ef1311b65767c329c8a9c50160a86e97c",
-   "size": 13411009
+   "sha256": "0b15cb7817ab2881a6c4a095fbe196d885e5073811e2b01c4167a3f5fc47b2a2",
+   "size": 13485027
   },
   {
    "path": "people/bei-3d.json",
