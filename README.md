@@ -1,3 +1,3 @@
 # Pathos updates
 Live update files for the installed Pathos app. The game checks `update.json` here and downloads changed files.
-Current version: **1.18.0**. Chapter 6, part 2. There's an old instant camera under the scooter seat, thirty birds around the city to photograph, and an album to fill for Mori. Ring him and he'll tell you what each one is. Your Pixikin rides along, in a sidecar if you get one, with its own helmets. When the album's full, Mori rebuilds the scooter: paint it, name it, add stickers, helmets and things for your keys. At home there's a hook, a charging screen and a shelf for the camera.
+Current version: **1.19.0**. A new developer menu: jump to any chapter, day, scene or side quest, move about the city, change your save, and edit any line in the game. Search it with Ctrl+K.

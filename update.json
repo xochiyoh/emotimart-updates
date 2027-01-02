@@ -1,7 +1,7 @@
 {
- "version": "1.18.0",
- "notes": "Chapter 6, part 2. There's an old instant camera under the scooter seat, thirty birds around the city to photograph, and an album to fill for Mori. Ring him and he'll tell you what each one is. Your Pixikin rides along, in a sidecar if you get one, with its own helmets. When the album's full, Mori rebuilds the scooter: paint it, name it, add stickers, helmets and things for your keys. At home there's a hook, a charging screen and a shelf for the camera.",
- "date": "2027-01-02T03:26:50.930Z",
+ "version": "1.19.0",
+ "notes": "A new developer menu: jump to any chapter, day, scene or side quest, move about the city, change your save, and edit any line in the game. Search it with Ctrl+K.",
+ "date": "2027-01-02T03:38:53.064Z",
  "files": [
   {
    "path": "city/signs.webp",
@@ -70,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "e9422de0a94fa7d91d9c6fad4f94e01ded455355a96aaaf937f5c0dd0cfb5e29",
-   "size": 13218006
+   "sha256": "425e2853fe7aa47645cce696c26dbcbca3cbc548decefd6d3e76a2525f4ec56f",
+   "size": 13244622
   },
   {
    "path": "people/bei-3d.json",
