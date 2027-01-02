@@ -1,7 +1,7 @@
 {
- "version": "1.21.0",
- "notes": "Play with a controller: menus, scenes, home, the roof, the city and the scooter. There is a Controller page in Options. Words, people and the picture can now move in new ways, ready for new scenes.",
- "date": "2027-01-02T06:28:42.377Z",
+ "version": "1.21.1",
+ "notes": "Close-ups land on faces.",
+ "date": "2027-01-02T06:31:34.653Z",
  "files": [
   {
    "path": "city/signs.webp",
@@ -70,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "0b15cb7817ab2881a6c4a095fbe196d885e5073811e2b01c4167a3f5fc47b2a2",
-   "size": 13485027
+   "sha256": "878e4491712ec417dc8b8163b955d23efb3700b92018711c998c9e9f05c7373f",
+   "size": 13485049
   },
   {
    "path": "people/bei-3d.json",
