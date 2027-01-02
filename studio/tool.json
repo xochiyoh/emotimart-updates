@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.2.0",
- "notes": "A spell check, and the GitHub key problem is fixed (that part needs the new download)",
- "made": "2027-01-02T08:18:19.006Z",
+ "version": "1.3.0",
+ "notes": "Chapter 7 is in: the whole month with Ji-eun, five side quests, and everything said on the boat and the stall.",
+ "made": "2027-01-02T12:30:58.864Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "2d2770857a07687013f076e314f1b8607beda2a2962cbe5581f432aabdc70440",
-   "size": 6737790
+   "sha256": "dc6e6bf7899b96dea6053a6b772d7f58fd9573a8389ba29382a6a9e74efa15b5",
+   "size": 6740284
   }
  ]
 }
