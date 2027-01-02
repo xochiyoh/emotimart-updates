@@ -1,7 +1,7 @@
 {
- "version": "1.24.2",
- "notes": "A loading screen while places are being built, and the city stays shut until Mori's chapter",
- "date": "2027-01-02T16:37:58.554Z",
+ "version": "1.24.3",
+ "notes": "Ready for lines and voices made in the studio",
+ "date": "2027-01-02T16:41:25.604Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "504a0d819699ddccaff3feb49d8e76ff5f67762a24d1f807709f1cc750a93068",
-   "size": 13986076
+   "sha256": "883d760467f3c747dcdc933eb695d482401193e49faac2b45d23412cad2270b2",
+   "size": 13986157
   },
   {
    "path": "people/bei-3d.json",
