@@ -1,8 +1,38 @@
 {
- "version": "1.21.1",
- "notes": "Close-ups land on faces.",
- "date": "2027-01-02T06:31:34.653Z",
+ "version": "1.22.0",
+ "notes": "Downtown and Hikari are proper streets again, down their own alleys. The city opens in chapter 6. New: the bus, the Elsewhere boxes, ladders on every block, and riding up any wall with the grips. Walking feels like walking.",
+ "date": "2027-01-02T07:47:53.326Z",
  "files": [
+  {
+   "path": "city/hood-back-home.webp",
+   "sha256": "43d4b33c59b85aae979058a376ce9047869c9fd75ebaf4e4ee013e5c3ef9f5d2",
+   "size": 98036
+  },
+  {
+   "path": "city/hood-back-senti.webp",
+   "sha256": "2bcaa30a34f448900293d78fe4981238d7064ab49b1073b0df158dbb86816b0e",
+   "size": 118766
+  },
+  {
+   "path": "city/hood-in-lane.webp",
+   "sha256": "01440205241f45d9008aec5ea70c42cd43477681819b406bc565dcb148a70373",
+   "size": 45726
+  },
+  {
+   "path": "city/hood-in-main.webp",
+   "sha256": "e17afda5e7ad92aab96cc7bc451f9da9137b4de57b39735a61efdbee61d8351f",
+   "size": 47976
+  },
+  {
+   "path": "city/hood-out-lane.webp",
+   "sha256": "26a7b4ce051b29232010a765e6755c60c3e87cd255157c13bf6431bad1651505",
+   "size": 39528
+  },
+  {
+   "path": "city/hood-out-main.webp",
+   "sha256": "0b4b8967d8efb46a7bbeefa98ba03ec7ef96f0df637cf6524a9c80e149aa8aa1",
+   "size": 44408
+  },
   {
    "path": "city/signs.webp",
    "sha256": "438fdb5a79fb4de64422436fc03a63686d802c42415f91d7fcb109b6266f6eed",
@@ -70,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "878e4491712ec417dc8b8163b955d23efb3700b92018711c998c9e9f05c7373f",
-   "size": 13485049
+   "sha256": "9223c26b922fd41a94a81badfecfe290049cedeb88fecb2f1ad9071a826d3355",
+   "size": 13553798
   },
   {
    "path": "people/bei-3d.json",
