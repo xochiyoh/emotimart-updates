@@ -1,7 +1,7 @@
 {
- "version": "1.23.1",
- "notes": "Chapter 7's words can be edited in Pathos Studio.",
- "date": "2027-01-02T12:30:25.405Z",
+ "version": "1.24.0",
+ "notes": "Chapter 8: Camak and the hostel. Do up eight rooms, run the desk, hire people, and go quiet",
+ "date": "2027-01-02T14:24:42.647Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "dd461fbe1292cbcd867e1d1d1f378c0602e03eaace05da1c28ebb45399c64638",
-   "size": 13776949
+   "sha256": "3f294649fb8f0795ad552094feb15f8269015cdb327885389d0ebc2804e74f02",
+   "size": 13982782
   },
   {
    "path": "people/bei-3d.json",
