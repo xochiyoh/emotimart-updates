@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.3.0",
- "notes": "Chapter 7 is in: the whole month with Ji-eun, five side quests, and everything said on the boat and the stall.",
- "made": "2027-01-02T12:30:58.864Z",
+ "version": "1.4.0",
+ "notes": "Chapter 8 is in: every scene, side quest, guest and number of the hostel can be changed",
+ "made": "2027-01-02T14:54:49.244Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "dc6e6bf7899b96dea6053a6b772d7f58fd9573a8389ba29382a6a9e74efa15b5",
-   "size": 6740284
+   "sha256": "d0cb994c9c18b290509cf8e189b10f0573e695aab6b01a7862b07ccafa92b6a2",
+   "size": 6740771
   }
  ]
 }
