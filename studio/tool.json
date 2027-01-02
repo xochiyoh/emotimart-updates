@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.26",
- "notes": "Chapter 6's city: the 24 doors, street quests, phone calls, the scooter, and the market under the street.",
- "made": "2027-01-02T02:28:53.020Z",
+ "version": "1.0.27",
+ "notes": "The city page has two new tabs: the 30 birds, and the scooter that's yours. Works from game 1.19.0.",
+ "made": "2027-01-02T03:39:49.795Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "48998ce311dc4e91618c2f66ce4bfca084a74ae073c54d6ccbc01420baa13225",
-   "size": 2178888
+   "sha256": "ac7b91ac67be536be2e292a0c544c4180d89c2e4a2fefe33b70f8910090bafe5",
+   "size": 2182083
   }
  ]
 }
