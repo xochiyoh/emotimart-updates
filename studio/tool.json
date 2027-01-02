@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.24",
- "notes": "Chapter 5's mechanic has its own page: every word, job and part. Works from game 1.15.0.",
- "made": "2027-01-01T23:14:01.477Z",
+ "version": "1.0.25",
+ "notes": "A new tab for everything you do on the floor with your animal. Works from game 1.16.0.",
+ "made": "2027-01-02T00:31:08.072Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "08fddf1e1f0f9b65b1c15b1c566f054b2a2c70e7402e675ee6683f91eb20b58c",
-   "size": 2167170
+   "sha256": "9d4ec34c578015f2e7911ec36a03b6d9b3fd77610da5cea20dc077b9bc144043",
+   "size": 2170094
   }
  ]
 }
