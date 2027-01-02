@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.5.3",
- "notes": "Once you've pushed something it stops being listed as waiting, and the count in the sidebar clears. Past pushes are tucked away on the Push page, and open when you click them.",
- "made": "2027-01-02T18:09:51.373Z",
+ "version": "1.6.0",
+ "notes": "Chapter 9's here: every line, the masters' notes, the booths, the play, the aunts, and her message, all ready to change.",
+ "made": "2027-01-02T18:27:33.633Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "5b8c0433eb70b07971b6438260c7fda42e2778728a2d087507ab4ccf4967ccfd",
-   "size": 6781631
+   "sha256": "b82f7969fc101bb99a0180faba25174a6391c20c41a990a40a937ed18bf532e0",
+   "size": 6784225
   }
  ]
 }
