@@ -1,7 +1,7 @@
 {
- "version": "1.23.0",
- "notes": "Chapter 7 is here: a month with Ji-eun on the harbour. Fish with a rod, dive, lift pots, go out with a fire on the bow, get it all ready, and run the stall at night. Her story, and five side quests. New clothes for your Kincom, new looks for the HoloHearth, a fish tank, and a fish that talks. The night market's moved down next to the water.",
- "date": "2027-01-02T12:28:19.161Z",
+ "version": "1.23.1",
+ "notes": "Chapter 7's words can be edited in Pathos Studio.",
+ "date": "2027-01-02T12:30:25.405Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "1e16bfb89e6a4d7b83f38685904d480397164eb9313c3a58b1bb8005af8a5132",
-   "size": 13777754
+   "sha256": "dd461fbe1292cbcd867e1d1d1f378c0602e03eaace05da1c28ebb45399c64638",
+   "size": 13776949
   },
   {
    "path": "people/bei-3d.json",
