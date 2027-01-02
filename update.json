@@ -1,7 +1,7 @@
 {
- "version": "1.20.0",
- "notes": "The city is tighter, brighter and wetter: neon, lanterns and reflections. A new hover scooter with your own hands on the bars. Your parcel box walks behind you, and floats along when you tell it to latch (L). Give people a lift, and they'll talk to you from the back seat.",
- "date": "2027-01-02T04:56:57.045Z",
+ "version": "1.20.1",
+ "notes": "The tram wires run down the middle of the road now, above the signs, so you can ride the whole street. Your Pixikin sits up properly in the sidecar.",
+ "date": "2027-01-02T05:47:34.513Z",
  "files": [
   {
    "path": "city/signs.webp",
@@ -70,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "b81d7a000fdaa628d6f4503ea94ac5630e990a2636e0230072bdbf54fe5b28ed",
-   "size": 13410780
+   "sha256": "36b508989e37bf918d37a22a120f589ef1311b65767c329c8a9c50160a86e97c",
+   "size": 13411009
   },
   {
    "path": "people/bei-3d.json",
