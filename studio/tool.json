@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.5.1",
- "notes": "A small check mark on lines you've replaced",
- "made": "2027-01-02T16:58:43.425Z",
+ "version": "1.5.2",
+ "notes": "Drag numbers to change them. Drag lines to rearrange them. Change who says any line by clicking their name. Right-click to cut, copy and paste. Open on the Push page goes to the change itself.",
+ "made": "2027-01-02T17:57:15.291Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "d606651615a72d0da19d9ae6664f2e58c0e3aa97bc2987caa9883726860ca42d",
-   "size": 133455
+   "sha256": "a6bfa80137056418a2e3d2ee27ad45e6f961bdfd819cc22f34db4f5dab3daae1",
+   "size": 135054
   },
   {
    "path": "studio.js",
-   "sha256": "34a353c7e63ead1da04e6ecedaf7c4abf0088c324237eca179a7d9fe59ba259c",
-   "size": 6766394
+   "sha256": "04219ac97432246ba0501b0aa643f8babac52468dc59a11a7e7600124b136c45",
+   "size": 6777173
   }
  ]
 }
