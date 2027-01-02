@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.6.0",
- "notes": "Chapter 9's here: every line, the masters' notes, the booths, the play, the aunts, and her message, all ready to change.",
- "made": "2027-01-02T18:27:33.633Z",
+ "version": "1.6.1",
+ "notes": "Matches game 1.25.1: the continuity fixes are in, and Jiaze's new lines in the booth are ready to change.",
+ "made": "2027-01-02T19:05:09.233Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
