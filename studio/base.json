@@ -1,9 +1,9 @@
 {
  "name": "Pathos",
- "live": "1.15.0",
- "made": "2027-01-01T23:13:07.222Z",
- "size": 16315942,
- "sha": "61e1f2e931a6713f5f9a0eec354b8ff4b5f8ea057f617adf3dfe0c9c767695a6",
+ "live": "1.16.0",
+ "made": "2027-01-02T00:30:32.630Z",
+ "size": 16372091,
+ "sha": "2308c3296fb66be38c342d81bd5ac14dbfe06acab65db03efb0182e630b9aa87",
  "ahead": false,
  "files": [
   {

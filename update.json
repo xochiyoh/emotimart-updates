@@ -1,7 +1,7 @@
 {
- "version": "1.15.0",
- "notes": "Chapter 5: small animals. Take one home, teach it on the table, then build its body with Su laoshi. Two new animals, and a page for yours on your phone.",
- "date": "2027-01-01T23:13:07.191Z",
+ "version": "1.16.0",
+ "notes": "Your Pixikin can be petted, hugged, carried and played with. Four new games with it, two for the small one, and it answers when you boop its nose.",
+ "date": "2027-01-02T00:30:32.594Z",
  "files": [
   {
    "path": "fonts/m-plus-rounded-1c-latin-800-normal.woff2",
@@ -25,8 +25,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "61e1f2e931a6713f5f9a0eec354b8ff4b5f8ea057f617adf3dfe0c9c767695a6",
-   "size": 16315942
+   "sha256": "2308c3296fb66be38c342d81bd5ac14dbfe06acab65db03efb0182e630b9aa87",
+   "size": 16372091
   },
   {
    "path": "people/bei-3d.json",
