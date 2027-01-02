@@ -1,7 +1,7 @@
 {
- "version": "1.25.0",
- "notes": "Chapter 9: The only one in the country. Seven crafts with the old masters, a festival to set out and walk round, eight booths, a play to shout at, and what Xinyi's mother left. There's something from each workshop for your flat, and a hanfu you can wear.",
- "date": "2027-01-02T18:26:23.501Z",
+ "version": "1.25.1",
+ "notes": "A full read-through: Mori remembers you from the first night, Jiaze is she at the quay, the Zhong family's years add up, no technician in the first days, more things for Hotaru to say when you leave, and you can send your helper a week's shopping money.",
+ "date": "2027-01-02T19:03:38.970Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "acd2da8939fb2ff27a3c67941d87896c36bbc47743d791b0ede6c7148fbcd531",
-   "size": 14264505
+   "sha256": "40495a194af3427918a9148da5cfb5eb176580687ec3c5f56245a6db00490990",
+   "size": 14272556
   },
   {
    "path": "people/bei-3d.json",
