@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.25",
- "notes": "A new tab for everything you do on the floor with your animal. Works from game 1.16.0.",
- "made": "2027-01-02T00:31:08.072Z",
+ "version": "1.0.26",
+ "notes": "Chapter 6's city: the 24 doors, street quests, phone calls, the scooter, and the market under the street.",
+ "made": "2027-01-02T02:28:53.020Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "9d4ec34c578015f2e7911ec36a03b6d9b3fd77610da5cea20dc077b9bc144043",
-   "size": 2170094
+   "sha256": "48998ce311dc4e91618c2f66ce4bfca084a74ae073c54d6ccbc01420baa13225",
+   "size": 2178888
   }
  ]
 }
