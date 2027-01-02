@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.5.0",
- "notes": "Add, take out or record any line, and see how much of the game is yours",
- "made": "2027-01-02T16:41:57.471Z",
+ "version": "1.5.1",
+ "notes": "A small check mark on lines you've replaced",
+ "made": "2027-01-02T16:58:43.425Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -66,8 +66,8 @@
   },
   {
    "path": "studio.js",
-   "sha256": "c13ee2e22fe364968eb461c9cc59e2ec8055d8b9c5b1ac3781315046edc39508",
-   "size": 6766304
+   "sha256": "34a353c7e63ead1da04e6ecedaf7c4abf0088c324237eca179a7d9fe59ba259c",
+   "size": 6766394
   }
  ]
 }
