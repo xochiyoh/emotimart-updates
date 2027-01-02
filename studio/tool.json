@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.27",
- "notes": "The city page has two new tabs: the 30 birds, and the scooter that's yours. Works from game 1.19.0.",
- "made": "2027-01-02T03:39:49.795Z",
+ "version": "1.0.28",
+ "notes": "Art and sound: swap any sprite, portrait, background, song or sound effect for your own, and add new ones to your scenes. Search takes words in any order, suggests spellings, and finds things to do as well as things to read. Home asks what you want to change.",
+ "made": "2027-01-02T05:03:44.610Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "c8b26046e25fe3ed808158180c5065eca15b1ff9e46dfea6947c55f3c8cbae58",
-   "size": 110371
+   "sha256": "487d41dc49da4a2ab229fe441b3446cc75ade42170421aaea97828359179fc02",
+   "size": 118122
   },
   {
    "path": "studio.js",
-   "sha256": "ac7b91ac67be536be2e292a0c544c4180d89c2e4a2fefe33b70f8910090bafe5",
-   "size": 2182083
+   "sha256": "fa8524d12af7119440282013601eddf6dae4cd088a1975118d60e8e531512a9b",
+   "size": 5639526
   }
  ]
 }
