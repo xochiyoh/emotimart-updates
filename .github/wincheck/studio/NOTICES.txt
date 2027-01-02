@@ -1,0 +1,17 @@
+Pathos Studio
+
+Character faces and hairstyles are based on models by Vault Models, licensed CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). They have been cut apart, reshaped and recoloured.
+
+Figtree, M PLUS Rounded 1c and Nunito are used under the SIL Open Font License 1.1.
+
+three.js, Preact, @preact/signals, acorn, fflate and Electron are used under the MIT License.
+Chromium's own notices are in LICENSES.chromium.html beside the app.
+
+meshoptimizer (MIT), Copyright (c) 2016-2026 Arseny Kapoulkine
+https://github.com/zeux/meshoptimizer
+
+English dictionaries: SCOWL and its Hunspell build, Copyright (c) 2000-2020 Kevin Atkinson, and the
+British list with thanks to J Ross Beresford, by way of wooorm/dictionaries (MIT and BSD). They come
+with no warranty. The collective work is Copyright 2000-2018 by Kevin Atkinson as well as any of the
+copyrights mentioned in the README at http://wordlist.aspell.net. nspell (MIT), Copyright (c) 2016 Titus Wormer.

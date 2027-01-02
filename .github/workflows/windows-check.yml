@@ -1,0 +1,37 @@
+# Opens Pathos and Pathos Studio on a real Windows machine after each push, and puts pictures and a report on the windows-check branch.
+name: Windows check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['update.json', 'studio/tool.json', '.github/**']
+concurrency: { group: windows-check, cancel-in-progress: true }
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Get Electron and Playwright
+        shell: bash
+        run: mkdir -p ../wc && cp -r .github/wincheck/. ../wc/ && cd ../wc && npm init -y >/dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i electron@45 playwright@1 --no-audit --no-fund
+      - name: Lay the two apps out
+        shell: bash
+        run: |
+          cd ../wc; R="$GITHUB_WORKSPACE"
+          mkdir -p game/game studio/base; cp -r "$R"/index.html game/game/
+          for d in fonts voice sprites people city; do cp -r "$R/$d" game/game/; cp -r "$R/$d" studio/base/; done
+          cp -r "$R/studio/app" studio/app; cp "$R/studio/base.html" studio/base/index.html; cp "$R/studio/base.json" studio/base/base.json
+      - name: Open them
+        shell: bash
+        run: cd ../wc && node check.mjs
+      - name: Keep the pictures
+        if: always()
+        shell: bash
+        run: |
+          cd ../wc/out || exit 0; git init -q -b windows-check; git config user.name "Windows check"; git config user.email "windows-check@users.noreply.github.com"
+          git add -A; git commit -qm "Windows check of ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" windows-check

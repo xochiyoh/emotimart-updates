@@ -1,0 +1,17 @@
+{
+  "name": "emotimart",
+  "version": "1.9.0",
+  "description": "A month of nights at a 24-hour convenience store.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Pathos",
+  "license": "UNLICENSED",
+  "productName": "Pathos",
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.7.0"
+  }
+}

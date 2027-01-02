@@ -1,0 +1,9 @@
+{
+  "name": "pathos-studio",
+  "productName": "Pathos Studio",
+  "version": "1.2.0",
+  "description": "A workshop for changing Pathos without touching the game.",
+  "main": "main.js",
+  "author": "Pathos",
+  "license": "UNLICENSED"
+}
