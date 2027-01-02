@@ -1,7 +1,7 @@
 {
- "version": "1.24.4",
- "notes": "4 rewritten lines.",
- "date": "2027-01-02T18:03:38.819Z",
+ "version": "1.25.0",
+ "notes": "Chapter 9: The only one in the country. Seven crafts with the old masters, a festival to set out and walk round, eight booths, a play to shout at, and what Xinyi's mother left. There's something from each workshop for your flat, and a hanfu you can wear.",
+ "date": "2027-01-02T18:26:23.501Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "bb1cd44ce0113065dd04186a9bc82bb7b8ff4525001e43e27605ced99bcb1b96",
-   "size": 14006746
+   "sha256": "acd2da8939fb2ff27a3c67941d87896c36bbc47743d791b0ede6c7148fbcd531",
+   "size": 14264505
   },
   {
    "path": "people/bei-3d.json",
@@ -443,6 +443,5 @@
    "sha256": "b71844fc5e9ddff9ea6222fa38977c4bb3cb827b17397db9ad36d812babf3444",
    "size": 22
   }
- ],
- "studio": "1.5.1"
+ ]
 }
