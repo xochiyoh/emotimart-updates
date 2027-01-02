@@ -1,7 +1,7 @@
 {
- "version": "1.24.3",
- "notes": "Ready for lines and voices made in the studio",
- "date": "2027-01-02T16:41:25.604Z",
+ "version": "1.24.4",
+ "notes": "4 rewritten lines.",
+ "date": "2027-01-02T18:03:38.819Z",
  "files": [
   {
    "path": "city/hood-back-home.webp",
@@ -100,8 +100,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "883d760467f3c747dcdc933eb695d482401193e49faac2b45d23412cad2270b2",
-   "size": 13986157
+   "sha256": "bb1cd44ce0113065dd04186a9bc82bb7b8ff4525001e43e27605ced99bcb1b96",
+   "size": 14006746
   },
   {
    "path": "people/bei-3d.json",
@@ -443,5 +443,6 @@
    "sha256": "b71844fc5e9ddff9ea6222fa38977c4bb3cb827b17397db9ad36d812babf3444",
    "size": 22
   }
- ]
+ ],
+ "studio": "1.5.1"
 }
