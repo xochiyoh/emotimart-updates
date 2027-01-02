@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.0.29",
- "notes": "Side quests: put somebody on the city map, say what they want, add the steps, and try it in the city. And you can save any original drawing at full size to draw over.",
- "made": "2027-01-02T05:50:21.056Z",
+ "version": "1.1.0",
+ "notes": "Make words wiggle, shake, glow and arrive one at a time. Bring up to five people on screen, and have them react, move and change. Camera moves, weather, over thirty ways to change places, full-screen pictures, and choices against the clock.",
+ "made": "2027-01-02T06:29:43.365Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "5b60ea3f7c16b5eb30c04aad51f5bea9f649f325ff1e2a726c8fc9367ace1a05",
-   "size": 123186
+   "sha256": "1b19016bb3e6fdce2494ee2bef98cc55af3af378c5bbf9f37963cc9423464d99",
+   "size": 129216
   },
   {
    "path": "studio.js",
-   "sha256": "b9093143e35387ea3a5fcaf96a33a7a695f5f635ae8b8c02dfd3acff736916e4",
-   "size": 6064493
+   "sha256": "064f3ad67cda428484f3f5d1e66989b11e30886ceaab5d5051c3707868bc1f46",
+   "size": 6127235
   }
  ]
 }
