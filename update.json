@@ -1,7 +1,7 @@
 {
- "version": "1.17.0",
- "notes": "Chapter 6, part 1: an open city. Ride a hover scooter for Morimoto, deliver to 24 doors, climb to the roofs, cross the bridges, ride the wires, and find the market under the street.",
- "date": "2027-01-02T02:27:59.685Z",
+ "version": "1.18.0",
+ "notes": "Chapter 6, part 2. There's an old instant camera under the scooter seat, thirty birds around the city to photograph, and an album to fill for Mori. Ring him and he'll tell you what each one is. Your Pixikin rides along, in a sidecar if you get one, with its own helmets. When the album's full, Mori rebuilds the scooter: paint it, name it, add stickers, helmets and things for your keys. At home there's a hook, a charging screen and a shelf for the camera.",
+ "date": "2027-01-02T03:26:50.930Z",
  "files": [
   {
    "path": "city/signs.webp",
@@ -70,8 +70,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "82540e2c05166d0626062a76d2802368057b21aab08199b744a71b4d016f3685",
-   "size": 13068473
+   "sha256": "e9422de0a94fa7d91d9c6fad4f94e01ded455355a96aaaf937f5c0dd0cfb5e29",
+   "size": 13218006
   },
   {
    "path": "people/bei-3d.json",
