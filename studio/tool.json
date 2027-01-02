@@ -1,8 +1,8 @@
 {
  "kind": "pathos-studio",
- "version": "1.1.1",
- "notes": "Comes with Pathos 1.21.1.",
- "made": "2027-01-02T06:32:17.449Z",
+ "version": "1.1.2",
+ "notes": "Fixes the see-through panel that covered the page when you clicked into a line. Keeps what you typed if you leave halfway. The plum is back.",
+ "made": "2027-01-02T07:02:17.909Z",
  "files": [
   {
    "path": "fonts/figtree.woff2",
@@ -61,13 +61,13 @@
   },
   {
    "path": "studio.css",
-   "sha256": "1b19016bb3e6fdce2494ee2bef98cc55af3af378c5bbf9f37963cc9423464d99",
-   "size": 129216
+   "sha256": "3a8fed4bbdc5fd3b5ba0047ba61e2e1e3eed7399fbba1c5c566a314f84a02ac0",
+   "size": 129227
   },
   {
    "path": "studio.js",
-   "sha256": "064f3ad67cda428484f3f5d1e66989b11e30886ceaab5d5051c3707868bc1f46",
-   "size": 6127235
+   "sha256": "fce7985ac36aa111a5c7e2a73844800a5f224091ad9b7378cd7d28e5340e5a04",
+   "size": 6127673
   }
  ]
 }
